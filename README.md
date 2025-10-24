@@ -1,5 +1,55 @@
 # Government Social Support Portal
 
+## Getting Started
+
+### Prerequisites
+
+- **Node.js** 18+ (recommended: 20+)
+- **npm** 9+ or **yarn** 1.22+
+
+### Installation
+
+1 **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+2 **Configure environment variables**
+
+Update a `.env` file in the root directory:
+
+   ```env
+   VITE_OPENAI_API_KEY=your_api_key_here
+   VITE_API_URL=your_api_url_here
+   VITE_API_MODEL=your_model_here
+   ```
+
+**Important:**
+
+- The API key must be prefixed with `VITE_` for Vite to expose it to the client
+
+3 **Start development server**
+
+   ```bash
+   npm run dev
+   ```
+
+The application will open at `http://localhost:3000`
+
+### Available Scripts
+
+```bash
+# Development server with hot reload
+npm run dev
+
+# Type-check and build for production
+npm run build
+
+# Preview production build locally
+npm run preview
+```
+
 ## Technology Stack
 
 ### Core Framework
@@ -73,56 +123,6 @@ src/
 ├── theme.ts                   # Material UI theme (RTL/LTR support)
 ├── App.tsx                    # Root component
 └── main.tsx                   # Application entry point
-```
-
-## Getting Started
-
-### Prerequisites
-
-- **Node.js** 18+ (recommended: 20+)
-- **npm** 9+ or **yarn** 1.22+
-
-### Installation
-
-1 **Install dependencies**
-
-   ```bash
-   npm install
-   ```
-
-2 **Configure environment variables**
-
-Update a `.env` file in the root directory:
-
-   ```env
-   VITE_OPENAI_API_KEY=your_api_key_here
-   VITE_API_URL=your_api_url_here
-   VITE_API_MODEL=your_model_here
-   ```
-
-**Important:**
-
-- The API key must be prefixed with `VITE_` for Vite to expose it to the client
-
-3 **Start development server**
-
-   ```bash
-   npm run dev
-   ```
-
-The application will open at `http://localhost:3000`
-
-### Available Scripts
-
-```bash
-# Development server with hot reload
-npm run dev
-
-# Type-check and build for production
-npm run build
-
-# Preview production build locally
-npm run preview
 ```
 
 ## Internationalization (i18n)
